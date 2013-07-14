@@ -1,1 +1,2 @@
-Welcome to the SWF-Activity-Module2.5 wiki!
+## SWF Activity Module for Moodle 2.5+
+### Truly interactive elearning with Rich Internet Applications
