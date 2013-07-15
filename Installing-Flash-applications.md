@@ -9,6 +9,6 @@ To install new applications, upload them to this directory via FTP. They will be
 By default, the following Flash applications are included with the SWF Activity Module:
 
 * /moodle/mod/swf/swfs/concept_map.swf (Not yet working in Moodle 2.5+)
-* /moodle/mod/swf/swfs/player.swf (JW Media Player)
+* /moodle/mod/swf/swfs/player.swf ([JW Media Player](http://www.longtailvideo.com/jw-player/))
 * /moodle/mod/swf/swfs/preloader.swf (Loads and displays self-contained Flash learning content. Can also send grades to Moodle's grade book)
-* /moodle/mod/swf/swfs/StrobeMediaPlayback.swf (Free and open source, extensible video and multimedia player with lots of functions and features)
+* /moodle/mod/swf/swfs/StrobeMediaPlayback.swf ([Strobe Media Playback](http://sourceforge.net/projects/smp.adobe/) is a free and open source, extensible video and multimedia player with lots of functions and features)
