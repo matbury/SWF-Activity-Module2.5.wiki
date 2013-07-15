@@ -1,0 +1,14 @@
+The Flash applications directory is located in:
+
+* /moodle/mod/swf/swfs/
+
+To install new applications, upload them to this directory via FTP. They will be automatically listed on the SWF Activity Module instance form.
+
+### Included Flash apps
+
+By default, the following Flash applications are included with the SWF Activity Module:
+
+* /moodle/mod/swf/swfs/concept_map.swf (Not yet working in Moodle 2.5+)
+* /moodle/mod/swf/swfs/player.swf (JW Media Player)
+* /moodle/mod/swf/swfs/preloader.swf (Loads and displays self-contained Flash learning content. Can also send grades to Moodle's grade book)
+* /moodle/mod/swf/swfs/StrobeMediaPlayback.swf (Free and open source, extensible video and multimedia player with lots of functions and features)
