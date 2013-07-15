@@ -1,0 +1,42 @@
+The SWF Activity Module content library is located in /moodledata/repository/swfcontent/ by default.
+
+The Content Library is where learning content cartridges (LCCs) are stored and loaded by Flash applications deployed using the SWF Activity module.
+
+LCCs are web standards compliant and open format directory structures and multimedia files. As an example and for testing purposes, a Creative Commons licensed LCC, named Common objects, is provided with the module download.
+
+### Common Objects
+
+The Common Objects LCC, follows the standard directory structure and contains a correctly formatted SMIL XML file that references the included multimedia files. The directory structure is as follows:
+
+* /commonobjects/mp3/... (audio files)
+* /commonobjects/pix/... (images)
+* /commonobjects/xml/... (SMIL XML files)
+* /commonobjects/licence.txt
+
+When correctly placed in the Content Library, the SWF Activity Module instance form will automatically detect all the SMIL and other XML files and list them in a select list on the form. Here is an example of the correct positioning:
+
+* /moodledata/repository/swfcontent/mmlc/commonobjects/
+
+The SWF Activity Module instance form searches the directories like this, where * is a wild card, i.e. any directory or file name:
+
+* /moodledata/repository/swfcontent/*/*/xml/*.smil
+* and
+* /moodledata/repository/swfcontent/*/*/xml/*.xml
+
+Directories immediately under /moodledata/repository/swfcontent/ should be unique namespaces so that users can easily see who/where the LLCs are from. If you create your own LLCs, it's a good idea to use your website domain name as your unique namespace, e.g. /mysite/, /matbury/, or /moodle/. My domain name is matbury.com, therefore, if I create an LCC called "Giant Cats", I should put it in:
+
+* /moodledata/repository/swfcontent/matbury/giantcats/
+
+And the SMIL files should be located in:
+
+* /moodledata/repository/swfcontent/matbury/giantcats/xml/giantcats.smil
+
+If your domain name is example.com and you create an LCC called "Giant Cats", you should put it in:
+
+* /moodledata/repository/swfcontent/example/giantcats/
+
+And the SMIL files should be located in:
+
+* /moodledata/repository/swfcontent/example/giantcats/xml/giantcats.smil
+
+This way, you can see that you can avoid namespace conflicts and overwriting files by accident.
