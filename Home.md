@@ -1,3 +1,4 @@
+![SWF Activity Module logo](http://matbury.com/assets/swf_module_header.png)
 ## SWF Activity Module for Moodle 2.5+
 ### Truly interactive elearning with Rich Internet Applications
 
