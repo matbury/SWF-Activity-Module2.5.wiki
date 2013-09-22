@@ -4,6 +4,21 @@ The Content Library is where learning content cartridges (LCCs) are stored and l
 
 LCCs are web standards compliant and open format directory structures and multimedia files. As an example and for testing purposes, a Creative Commons licensed LCC, named Common objects, is provided with the module download.
 
+Files stored in the content library are not imported into Moodle's main file repositories. This means that if you edit a file in /moodledata/repository/swfcontent/, the changes will be reflected throughout the site in all instances of the SWF Activity Module that use it. Users' browser caches can be selectively overridden simply by adding a suffix query string to the file URL in the SMIL or XML file, e.g.
+
+* <img src="commonobjects/mp3/my_sound.mp3" />
+
+changes to
+
+* <img src="commonobjects/mp3/my_sound.mp3?nocache=1" />
+
+and subsequent edits can be changed incrementally
+
+* <img src="commonobjects/mp3/my_edited_sound.mp3?nocache=2" />
+* <img src="commonobjects/mp3/my_edited_sound.mp3?nocache=3" />
+* <img src="commonobjects/mp3/my_edited_sound.mp3?nocache=4" />
+* etc.
+
 ### Common Objects
 
 The Common Objects LCC, follows the standard directory structure and contains a correctly formatted SMIL XML file that references the included multimedia files. The directory structure is as follows:
