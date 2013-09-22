@@ -7,7 +7,7 @@ The Content Library is where learning content cartridges (LCCs) are stored and l
 to which the Flash app can append the relative paths to files in the LCCs, e.g.
 
 * http://example.com/moodle/mod/swf/content.php/ + matbury/commonobjects/xml/common_objects.smil
-* http://example.com/moodle/mod/swf/content.php/ + matbury/commonobjects/mp3/book_its_a.mp3
+* http://example.com/moodle/mod/swf/content.php/ + matbury/commonobjects/audio/book_its_a.mp3
 * http://example.com/moodle/mod/swf/content.php/ + matbury/commonobjects/img/book.jpg
 
 This means that LCCs can be zipped/backed up and restored or transferred from one Moodle installation to another and be quickly and easily deployed. A typical LCC library can contain many thousands of files or more and this approach makes managing content in and across Moodle installations faster and more efficient.
