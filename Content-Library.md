@@ -1,6 +1,16 @@
 The SWF Activity Module content library is located in /moodledata/repository/swfcontent/ by default.
 
-The Content Library is where learning content cartridges (LCCs) are stored and loaded by Flash applications deployed using the SWF Activity module.
+The Content Library is where learning content cartridges (LCCs) are stored and loaded by Flash apps deployed using the SWF Activity module. The SWF Activity Module provides a base URL to a proxy script, e.g.
+
+* http://example.com/moodle/mod/swf/content.php/
+
+to which the Flash app can append the relative paths to files in the LCCs, e.g.
+
+* http://example.com/moodle/mod/swf/content.php/ + matbury/commonobjects/xml/common_objects.smil
+* http://example.com/moodle/mod/swf/content.php/ + matbury/commonobjects/mp3/book_its_a.mp3
+* http://example.com/moodle/mod/swf/content.php/ + matbury/commonobjects/img/book.jpg
+
+This means that LCCs can be zipped/backed up and restored or transferred from one Moodle installation to another and be quickly and easily deployed. A typical LCC library can contain many thousands of files or more and this approach makes managing content in and across Moodle installations faster and more efficient.
 
 LCCs are web standards compliant and open format directory structures and multimedia files. As an example and for testing purposes, a Creative Commons licensed LCC, named Common objects, is provided with the module download.
 
