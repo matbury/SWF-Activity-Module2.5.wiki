@@ -2,7 +2,8 @@
 ### Introduction ###
 This page describes how Actionscript 3.0 developers can include code in learning applications that sends grades to Moodle's grade book via the SWF Activity Module API.
 ### Requirements ###
-* The SWF Activity Module com.matbury.sam.data package installed in your Actionscript 3.0 class path 
+* The SWF Activity Module com.matbury.sam.data package installed in your Actionscript 3.0 class path
+
 The following SWF Activity Module instance parameters, on the "Editing SWF" page, should be left at their default values:
 * Allow Script Access = all
 * Allow Networking = sameDomain
