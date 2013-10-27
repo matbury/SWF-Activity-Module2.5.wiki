@@ -81,5 +81,5 @@ The following SWF Activity Module instance parameters, on the "Editing SWF" page
 			removeListeners(loader);
 			// Inform user, e.g. "\n SecurityError: " + event.text);
 		}
-	}
-}
+		}
+		}
