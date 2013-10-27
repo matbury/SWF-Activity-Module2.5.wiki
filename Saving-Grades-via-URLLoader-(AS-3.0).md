@@ -42,13 +42,13 @@ The following SWF Activity Module instance parameters, on the "Editing SWF" page
 			vars.swfid = FlashVars.swfid;
 			vars.rawgrade = 100; // Grade %
 			vars.feedbackformat = 360; // Elapsed time in seconds
-			vars.feedback = _feedback.text;
+			vars.feedback = "This is some example feedback text.";
 			request.data = vars;
 			request.method = URLRequestMethod.POST;
 			try {
 				_loader.load(request);
 			} catch (e:Error) {
-				_results.appendText("\n" + e.name + ", " + e.message);
+				// Inform user, e.g. "\n" + e.name + ", " + e.message;
 			}
 		}
 		
