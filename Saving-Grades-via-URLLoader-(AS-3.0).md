@@ -8,19 +8,19 @@ The following SWF Activity Module instance parameters, on the "Editing SWF" page
 * Allow Networking = sameDomain
 ### Example code ###
 
-	import flash.events.Event;
-	import flash.events.IEventDispatcher;
-	import flash.events.IOErrorEvent;
-	import flash.events.MouseEvent;
-	import flash.events.SecurityErrorEvent;
-	import flash.net.URLLoader;
-	import flash.net.URLRequest;
-	import flash.net.URLRequestMethod;
-	import flash.net.URLVariables;
-	import com.matbury.sam.data.FlashVars;
-	
-	public class GradeupdateExample extends Sprite {
-
+		import flash.events.Event;
+		import flash.events.IEventDispatcher;
+		import flash.events.IOErrorEvent;
+		import flash.events.MouseEvent;
+		import flash.events.SecurityErrorEvent;
+		import flash.net.URLLoader;
+		import flash.net.URLRequest;
+		import flash.net.URLRequestMethod;
+		import flash.net.URLVariables;
+		import com.matbury.sam.data.FlashVars;
+		
+		public class GradeupdateExample extends Sprite {
+		
 		private var _loader:URLLoader;
 		
 		public function GradeupdateExample() {
