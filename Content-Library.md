@@ -1,4 +1,4 @@
-The SWF Activity Module content library is located in /moodledata/repository/swfcontent/ by default.
+The SWF Activity Module content library is located in /moodledata/repository/swf/content/ by default.
 
 The Content Library is where learning content cartridges (LCCs) are stored and loaded by Flash apps deployed using the SWF Activity module. The SWF Activity Module provides a base URL to a proxy script, e.g.
 
@@ -14,7 +14,7 @@ This means that LCCs can be zipped/backed up and restored or transferred from on
 
 LCCs are web standards compliant and open format directory structures and multimedia files. As an example and for testing purposes, a Creative Commons licensed LCC, named Common objects, is provided with the module download.
 
-Files stored in the content library are not imported into Moodle's main file repositories. This means that if you edit a file in /moodledata/repository/swfcontent/, the changes will be reflected throughout the site in all instances of the SWF Activity Module that use it. Users' browser caches can be selectively overridden simply by adding a suffix query string to the file URL in the SMIL or XML file, e.g. (please omit the underscores):
+Files stored in the content library are not imported into Moodle's main file repositories. This means that if you edit a file in /moodledata/repository/swf/content/, the changes will be reflected throughout the site in all instances of the SWF Activity Module that use it. Users' browser caches can be selectively overridden simply by adding a suffix query string to the file URL in the SMIL or XML file, e.g. (please omit the underscores):
 
 * <_img src="commonobjects/mp3/my_sound.mp3" /_>
 
@@ -38,30 +38,30 @@ The Common Objects LCC, follows the standard directory structure and contains a 
 * /commonobjects/xml/... (SMIL XML files)
 * /commonobjects/licence.txt
 
-When correctly placed in the Content Library, the SWF Activity Module instance form will automatically detect all the SMIL and other XML files and list them in a select list on the form. Here is an example of the correct positioning:
+When correctly placed in the Content Library, the SWF Activity Module instance form will automatically detect all the SMIL and other XML files and list them in a select list on the form. Here is an example of the correct positioning (replace [yournamespace] with a unique identifier string for you):
 
-* /moodledata/repository/swfcontent/mmlc/commonobjects/
+* /moodledata/repository/swf/content/[yournamespace]/commonobjects/
 
 The SWF Activity Module instance form searches the directories like this, where * is a wild card, i.e. any directory or file name:
 
-* /moodledata/repository/swfcontent/*/*/xml/*.smil
+* /moodledata/repository/swf/content/*/*/xml/*.smil
 * and
-* /moodledata/repository/swfcontent/*/*/xml/*.xml
+* /moodledata/repository/swf/content/*/*/xml/*.xml
 
-Directories immediately under /moodledata/repository/swfcontent/ should be unique namespaces so that users can easily see who/where the LLCs are from. If you create your own LLCs, it's a good idea to use your website domain name as your unique namespace, e.g. /mysite/, /matbury/, or /moodle/. My domain name is matbury.com, therefore, if I create an LCC called "Giant Cats", I should put it in:
+Directories immediately under /moodledata/repository/swf/content/ should be unique namespaces [yournamespace] so that users can easily see who/where the LLCs are from. If you create your own LLCs, it's a good idea to use your website domain name as your unique namespace, e.g. /mysite/, /matbury/, or /moodle/. My domain name is matbury.com, therefore, if I create an LCC called "Giant Cats", I should put it in:
 
-* /moodledata/repository/swfcontent/matbury/giantcats/
+* /moodledata/repository/swf/content/matbury/giantcats/
 
 And the SMIL files should be located in:
 
-* /moodledata/repository/swfcontent/matbury/giantcats/xml/giantcats.smil
+* /moodledata/repository/swf/content/matbury/giantcats/xml/giantcats.smil
 
 If your domain name is example.com and you create an LCC called "Giant Cats", you should put it in:
 
-* /moodledata/repository/swfcontent/example/giantcats/
+* /moodledata/repository/swf/content/example/giantcats/
 
 And the SMIL files should be located in:
 
-* /moodledata/repository/swfcontent/example/giantcats/xml/giantcats.smil
+* /moodledata/repository/swf/content/example/giantcats/xml/giantcats.smil
 
 This way, you can see that you can avoid namespace conflicts and overwriting files by accident.
