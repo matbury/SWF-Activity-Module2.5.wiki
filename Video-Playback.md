@@ -1,5 +1,12 @@
+### Choosing video to play
+1. Create or edit an instance of the SWF Activity Module in the desired course page.
+1. In the SWF Activity Module instance editing page, scroll down to the section **Video, Flash Content, and Playlists**
+1. Either select the desired video or playlist from the **Repository File** list, or copy and paste the full video URL, e.g. `https://www.youtube.com/watch?v=mkkNjyOrpmo`, into the **Full URL** text box.
+1. Click Save.
+1. That's it!
+
 ### Uploading videos to moodledata
-Video files and playlists can be uploaded to the SWF Activity Module moodledata directory with an FTP client. You must have FTP access on the server in order to do this. The default directory is:
+To make videos and playlists available in the **Repository File** dropdown list, they must be uploaded to the correct directories. Video files and playlists can be uploaded to the SWF Activity Module moodledata directory with an FTP client. You must have FTP access on the server in order to do this. The default directory is:
 
 `/moodledata/repository/swf/content/video/` + [namespace]/ + [videofilename.ext]
 
